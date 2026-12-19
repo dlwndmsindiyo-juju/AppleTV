@@ -2,7 +2,7 @@
 
 Apple TV의 시네마틱한 화면 경험을 바탕으로 작품 탐색, 프로필별 보관과 이어보기, 스포츠 콘텐츠를 구현한 비공식 OTT 웹 리뉴얼 팀 프로젝트입니다.
 
-[배포 사이트](https://apple-tv-redesign.vercel.app/)
+[배포 사이트](https://ott-tv-redesign.vercel.app/)
 
 ## 주요 기능
 
